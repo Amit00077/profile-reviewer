@@ -17,7 +17,7 @@ export class ApiError extends Error {
 }
 
 const FRIENDLY: Record<string, { title: string; hint?: string }> = {
-  BACKEND_UNAVAILABLE: { title: "Can't reach the PhotoScore server", hint: 'Make sure the backend is running on port 8000, then try again.' },
+  BACKEND_UNAVAILABLE: { title: "Can't reach the PhotoScore server", hint: 'The server may be starting up, which can take up to a minute. Please wait a moment and try again.' },
   MISSING_API_KEY: { title: 'AI analysis is not configured', hint: 'Add GEMINI_API_KEY to backend/.env and restart the backend. We never show made-up results.' },
   INVALID_FILE_TYPE: { title: 'Unsupported file type', hint: 'Use a JPG, PNG or WEBP photo.' },
   FILE_TOO_LARGE: { title: 'File is too large', hint: 'Photos must be 10 MB or smaller.' },
